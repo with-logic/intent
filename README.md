@@ -364,5 +364,4 @@ major findings can approve the PR; it never merges it.
 Shared automation also creates or reuses Linear tickets, explains approved merges in the shared
 channel, and warms review caches from `main`. Its source stays in the private `with-logic/pipeline`
 repository and is read through a GitHub App restricted to that repository. Fork PRs and outside
-requests cannot start privileged reviews. Manual `@claude` help and lesson extraction remain
-available to current human repository writers.
+requests cannot start privileged reviews.
